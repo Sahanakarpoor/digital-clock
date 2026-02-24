@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: #fff;
+    font-family: 'Share Tech Mono', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.clock-container {
+    text-align: center;
+    background: #16213e;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.clock {
+    font-size: 5rem;
+    letter-spacing: 5px;
+    color: #e94560;
+    text-shadow: 0 0 20px #e94560;
+    margin-bottom: 30px;
+}
+
+#ampm {
+    font-size: 2rem;
+    margin-left: 10px;
+    color: #0f3460;
+    text-shadow: 0 0 10px #0f3460;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    background: #0f3460;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background: #e94560;
+    box-shadow: 0 0 15px #e94560;
+    transform: translateY(-2px);
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 600px) {
+    .clock {
+        font-size: 3rem;
+    }
+
+    .clock-container {
+        padding: 30px;
+    }
+}
